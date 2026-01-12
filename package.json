@@ -1,0 +1,12 @@
+{
+    "name": "sansu-test-app",
+    "version": "1.0.0",
+    "description": "Grade 1 Mathematics Test Application",
+    "main": "index.html",
+    "scripts": {
+        "start": "serve ."
+    },
+    "dependencies": {
+        "serve": "^14.2.0"
+    }
+}
