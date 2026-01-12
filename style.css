@@ -45,9 +45,60 @@ body {
 
 /* Header */
 header {
-    padding: 60px 0 40px;
-    text-align: center;
+    padding: 40px 0 20px;
 }
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.header-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.header-image {
+    flex: 0 0 250px;
+    animation: float 6s ease-in-out infinite;
+}
+
+.header-image img {
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        text-align: center;
+        flex-direction: column-reverse;
+    }
+
+    .header-image {
+        flex: 0 0 180px;
+        width: 180px;
+    }
+}
+
 
 .badge {
     display: inline-block;
