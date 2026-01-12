@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>小学校1年生 算数テスト | おうちで学習</title>
-    <meta name="description" content="小学校1年生向けの算数テスト（全24回）を無料でダウンロード・印刷できます。10までの計算から繰り上がり・繰り下がりまで。">
+    <meta name="description" content="小学校1年生向けの算数テスト（全24回）をブラウザで挑戦！10までの計算から繰り上がり・繰り下がりまで。">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -18,377 +18,154 @@
 <body>
     <div class="glass-bg"></div>
 
-    <header>
-        <div class="container header-content">
-            <div class="header-text">
-                <div class="badge">Grade 1</div>
-                <h1>小学校1年生 算数テスト</h1>
-                <p class="subtitle">全24回・各10問で基礎から応用までしっかりマスター！</p>
+    <!-- テスト選択画面 -->
+    <div id="home-screen">
+        <header>
+            <div class="container header-content">
+                <div class="header-text">
+                    <div class="badge">Grade 1</div>
+                    <h1>小学校1年生 算数テスト</h1>
+                    <p class="subtitle">全24回・各10問で基礎から応用までしっかりマスター！</p>
+                </div>
+                <div class="header-image">
+                    <img src="characters.png" alt="かわいいキャラクターたち">
+                </div>
             </div>
-            <div class="header-image">
-                <img src="characters.png" alt="かわいいキャラクターたち">
-            </div>
-        </div>
-    </header>
+        </header>
 
-    <main class="container">
-        <section class="hero-stats">
-            <div class="stat-card">
-                <i class="fas fa-file-pdf"></i>
-                <div class="stat-info">
-                    <span class="stat-value">24</span>
-                    <span class="stat-label">テスト回数</span>
+        <main class="container">
+            <section class="hero-stats">
+                <div class="stat-card">
+                    <i class="fas fa-calculator"></i>
+                    <div class="stat-info">
+                        <span class="stat-value">24</span>
+                        <span class="stat-label">テスト回数</span>
+                    </div>
                 </div>
-            </div>
-            <div class="stat-card">
-                <i class="fas fa-check-circle"></i>
-                <div class="stat-info">
-                    <span class="stat-value" id="progress-percent">0%</span>
-                    <span class="stat-label">完了率</span>
+                <div class="stat-card">
+                    <i class="fas fa-check-circle"></i>
+                    <div class="stat-info">
+                        <span class="stat-value" id="progress-percent">0%</span>
+                        <span class="stat-label">完了率</span>
+                    </div>
                 </div>
-            </div>
-            <div class="stat-card">
-                <i class="fas fa-print"></i>
-                <div class="stat-info">
-                    <span class="stat-value">Free</span>
-                    <span class="stat-label">印刷無料</span>
+                <div class="stat-card">
+                    <i class="fas fa-trophy"></i>
+                    <div class="stat-info">
+                        <span class="stat-value" id="avg-score">-</span>
+                        <span class="stat-label">平均点</span>
+                    </div>
                 </div>
-            </div>
-        </section>
-
-        <section class="instructions glass-panel">
-            <h2><i class="fas fa-lightbulb"></i> 使い方</h2>
-            <div class="instruction-steps">
-                <div class="step">
-                    <span class="step-num">1</span>
-                    <p>下のリストから学習したい回を選びます。</p>
-                </div>
-                <div class="step">
-                    <span class="step-num">2</span>
-                    <p>「PDFを開く」ボタンで問題を表示します。</p>
-                </div>
-                <div class="step">
-                    <span class="step-num">3</span>
-                    <p>おうちのプリンターで印刷して挑戦！</p>
-                </div>
-            </div>
-        </section>
-
-        <div class="curriculum-grid">
-            <!-- 第1期 -->
-            <section class="test-group glass-panel">
-                <div class="group-header color-1">
-                    <span class="group-tag">Phase 01</span>
-                    <h2>10までの数と計算</h2>
-                </div>
-                <ul class="test-list">
-                    <li class="test-item" data-id="1">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第1回：10までの数</span>
-                        </div>
-                        <a href="pdfs/test_01.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="2">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第2回：5までの足し算</span>
-                        </div>
-                        <a href="pdfs/test_02.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="3">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第3回：5までの引き算</span>
-                        </div>
-                        <a href="pdfs/test_03.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="4">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第4回：10までの足し算①</span>
-                        </div>
-                        <a href="pdfs/test_04.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="5">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第5回：10までの足し算②</span>
-                        </div>
-                        <a href="pdfs/test_05.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="6">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第6回：10までの引き算①</span>
-                        </div>
-                        <a href="pdfs/test_06.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="7">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第7回：10までの引き算②</span>
-                        </div>
-                        <a href="pdfs/test_07.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="8">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第8回：0の計算と復習</span>
-                        </div>
-                        <a href="pdfs/test_08.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                </ul>
             </section>
 
-            <!-- 第2期 -->
-            <section class="test-group glass-panel">
-                <div class="group-header color-2">
-                    <span class="group-tag">Phase 02</span>
-                    <h2>20までの数と計算</h2>
+            <section class="instructions glass-panel">
+                <h2><i class="fas fa-lightbulb"></i> 使い方</h2>
+                <div class="instruction-steps">
+                    <div class="step">
+                        <span class="step-num">1</span>
+                        <p>下のリストから学習したい回を選びます。</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-num">2</span>
+                        <p>「開始」ボタンで問題が表示されます。</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-num">3</span>
+                        <p>答えを入力して、採点してみよう！</p>
+                    </div>
                 </div>
-                <ul class="test-list">
-                    <li class="test-item" data-id="9">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第9回：20までの数①</span>
-                        </div>
-                        <a href="pdfs/test_09.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="10">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第10回：20までの数②</span>
-                        </div>
-                        <a href="pdfs/test_10.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="11">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第11回：20までの足し算①</span>
-                        </div>
-                        <a href="pdfs/test_11.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="12">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第12回：20までの足し算②</span>
-                        </div>
-                        <a href="pdfs/test_12.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="13">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第13回：20までの引き算①</span>
-                        </div>
-                        <a href="pdfs/test_13.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="14">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第14回：20までの引き算②</span>
-                        </div>
-                        <a href="pdfs/test_14.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="15">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第15回：20までの計算混合①</span>
-                        </div>
-                        <a href="pdfs/test_15.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="16">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第16回：20までの計算混合②</span>
-                        </div>
-                        <a href="pdfs/test_16.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                </ul>
             </section>
 
-            <!-- 第3期 -->
-            <section class="test-group glass-panel">
-                <div class="group-header color-3">
-                    <span class="group-tag">Phase 03</span>
-                    <h2>繰り上がり・繰り下がりと応用</h2>
-                </div>
-                <ul class="test-list">
-                    <li class="test-item" data-id="17">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第17回：繰り上がりのある足し算①</span>
-                        </div>
-                        <a href="pdfs/test_17.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="18">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第18回：繰り上がりのある足し算②</span>
-                        </div>
-                        <a href="pdfs/test_18.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="19">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第19回：大きさ比べ</span>
-                        </div>
-                        <a href="pdfs/test_19.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="20">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第20回：時計①</span>
-                        </div>
-                        <a href="pdfs/test_20.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="21">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第21回：繰り下がりのある引き算①</span>
-                        </div>
-                        <a href="pdfs/test_21.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="22">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第22回：時計②</span>
-                        </div>
-                        <a href="pdfs/test_22.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="23">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第23回：形</span>
-                        </div>
-                        <a href="pdfs/test_23.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                    <li class="test-item" data-id="24">
-                        <div class="test-info">
-                            <label class="checkbox-container">
-                                <input type="checkbox" class="test-checkbox">
-                                <span class="checkmark"></span>
-                            </label>
-                            <span class="test-title">第24回：総まとめ</span>
-                        </div>
-                        <a href="pdfs/test_24.pdf" target="_blank" class="pdf-link"><i
-                                class="fas fa-external-link-alt"></i> PDF</a>
-                    </li>
-                </ul>
-            </section>
-        </div>
+            <div class="curriculum-grid">
+                <!-- 第1期 -->
+                <section class="test-group glass-panel">
+                    <div class="group-header color-1">
+                        <span class="group-tag">Phase 01</span>
+                        <h2>10までの数と計算</h2>
+                    </div>
+                    <ul class="test-list" id="test-list-1"></ul>
+                </section>
 
-        <!-- 解答用紙 -->
-        <section class="answer-section glass-panel">
-            <div class="answer-content">
-                <i class="fas fa-key fa-3x"></i>
-                <div class="answer-text">
-                    <h3>解答用紙</h3>
-                    <p>全ての回の解答を一括で確認できます。</p>
-                </div>
-                <a href="pdfs/answers.pdf" target="_blank" class="btn-primary">解答用紙一覧を表示</a>
+                <!-- 第2期 -->
+                <section class="test-group glass-panel">
+                    <div class="group-header color-2">
+                        <span class="group-tag">Phase 02</span>
+                        <h2>20までの数と計算</h2>
+                    </div>
+                    <ul class="test-list" id="test-list-2"></ul>
+                </section>
+
+                <!-- 第3期 -->
+                <section class="test-group glass-panel">
+                    <div class="group-header color-3">
+                        <span class="group-tag">Phase 03</span>
+                        <h2>繰り上がり・繰り下がりと応用</h2>
+                    </div>
+                    <ul class="test-list" id="test-list-3"></ul>
+                </section>
             </div>
-        </section>
-    </main>
+        </main>
 
-    <footer>
+        <footer>
+            <div class="container">
+                <p>&copy; 2026 小学校1年生 算数テスト | 楽しく学ぼう！</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- テスト実施画面 -->
+    <div id="test-screen" style="display: none;">
         <div class="container">
-            <p>&copy; 2026 小学校1年生 算数テスト | 楽しく学ぼう！</p>
-        </div>
-    </footer>
+            <div class="test-header">
+                <button class="btn-back" onclick="goHome()"><i class="fas fa-arrow-left"></i> 戻る</button>
+                <h2 id="test-screen-title"></h2>
+                <button class="btn-print" onclick="window.print()"><i class="fas fa-print"></i> 印刷</button>
+            </div>
 
+            <div class="test-content">
+                <div class="question-grid" id="question-container"></div>
+
+                <div class="test-actions">
+                    <button class="btn-submit" onclick="submitTest()">
+                        <i class="fas fa-check"></i> 採点する
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 結果画面 -->
+    <div id="result-screen" style="display: none;">
+        <div class="container">
+            <div class="result-content">
+                <div class="result-character">
+                    <img id="result-char-img" src="characters.png" alt="キャラクター">
+                </div>
+                <h2 id="result-title"></h2>
+                <div class="score-display">
+                    <span class="score-number" id="score-number">0</span>
+                    <span class="score-total">/ 10問正解！</span>
+                </div>
+                <p id="result-message"></p>
+
+                <div class="result-actions">
+                    <button class="btn-primary" onclick="reviewAnswers()">
+                        <i class="fas fa-eye"></i> 答え合わせ
+                    </button>
+                    <button class="btn-secondary" onclick="goHome()">
+                        <i class="fas fa-home"></i> ホームに戻る
+                    </button>
+                </div>
+
+                <div class="answer-review" id="answer-review" style="display: none;">
+                    <h3>答え合わせ</h3>
+                    <div id="review-container"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
     <script src="app.js"></script>
 </body>
 
